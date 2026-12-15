@@ -14,3 +14,4 @@ Give a session a name with `--name demo`. See [wheels](https://github.com/wheels
 for how to set it up.
 
 [`lab.yaml`](lab.yaml) says what the lab is made of. Check it with `wheels lab check .`
+It is written in `wheels/v1alpha2`, which `wheels` reads from v0.2.0 on.
