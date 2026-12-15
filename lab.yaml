@@ -1,0 +1,7 @@
+apiVersion: wheels/v1alpha1
+kind: Lab
+metadata: {name: sandbox}
+spec:
+  title: A plain Linux VM
+  vms:
+    - {name: main, vm: ubuntu-26.04@v1.0.0}
