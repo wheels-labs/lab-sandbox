@@ -1,7 +1,13 @@
-apiVersion: wheels/v1alpha1
+apiVersion: wheels/v1alpha2
 kind: Lab
 metadata: {name: sandbox}
 spec:
   title: A plain Linux VM
-  vms:
-    - {name: main, vm: ubuntu-26.04@v1.0.0}
+  description: |
+    One VM with Ubuntu 26.04, 2 CPUs and 2 GiB of memory, on a network of its own.
+    It can reach the internet, and nothing else at home. Try anything, then throw it away.
+  tags: [linux, ubuntu, sandbox]
+  recipes:
+    kvm:
+      vms:
+        - {name: main, vm: ubuntu-26.04@v1.0.0}
