@@ -1,0 +1,9 @@
+apiVersion: wheels/draft
+kind: Spot
+metadata: {name: sandbox}
+spec:
+  title: A plain Linux VM
+  recipes:
+    kvm:
+      vms:
+        - {name: main, vm: ubuntu-26.04@v0.0.1}
